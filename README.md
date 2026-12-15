@@ -20,6 +20,7 @@ using sharkquant MCP:https://trade.sharkv2.com/mcp
 | BTC 专项 | [V0、V22 对比持有与定投 · 滚动窗口及成本压力](research/sharkquant_btc_baseline_review.md) |
 | 5.2 | [BTC 宏观投票、信号延迟与 V22 组合](research/sharkquant_phase5_2.md) |
 | 5.3 | [BTC V22 宏观过滤与动态仓位稳健性](research/sharkquant_phase5_3.md) |
+| 5.4 | [BTC 原生逐笔对账、周票时间差与执行压力](research/sharkquant_phase5_4.md) |
 
 ## 阅读说明
 
