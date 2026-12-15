@@ -16,7 +16,7 @@ using sharkquant MCP:https://trade.sharkv2.com/mcp
 | 4.4 | [V18–V23、参数稳定性和过拟合](research/sharkquant_phase4_4.md) |
 | 4.5 | [V0、V17、V18、V22 与买入持有、定投](research/sharkquant_phase4_5.md) |
 | 5.1 | [均值回归、交易成本与 V22 组合对照](research/sharkquant_phase5_1.md) |
-| 5.1B–D | [突破因子边际贡献 · 预注册方案与代码](research/sharkquant_phase5_1b_protocol.md) |
+| 5.1B–D | [预注册方案与代码](research/sharkquant_phase5_1b_protocol.md) · [48 项过滤器检验结果](research/sharkquant_phase5_1b_results.md) |
 
 ## 阅读说明
 
