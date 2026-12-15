@@ -15,6 +15,7 @@ using sharkquant MCP:https://trade.sharkv2.com/mcp
 | 4.3 | [V11–V17、成交量与分批退出](research/sharkquant_phase4_3.md) |
 | 4.4 | [V18–V23、参数稳定性和过拟合](research/sharkquant_phase4_4.md) |
 | 4.5 | [V0、V17、V18、V22 与买入持有、定投](research/sharkquant_phase4_5.md) |
+| 5.1 | [均值回归、交易成本与 V22 组合对照](research/sharkquant_phase5_1.md) |
 
 ## 阅读说明
 
