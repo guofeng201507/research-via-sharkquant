@@ -1,2 +1,23 @@
 # research-via-sharkquant
 using sharkquant MCP:https://trade.sharkv2.com/mcp
+
+用 SharkQuant 的历史行情和回测记录，研究加密资产策略的收益来源、回撤和跨市场表现。
+
+## 研究目录
+
+| 阶段 | 报告 |
+|---|---|
+| 1 | [BTC 突破策略 V0–V10 与年度对照](research/sharkquant_strategy_research.md) |
+| 2 | [行情校验、ADX 与逐笔归因](research/sharkquant_phase2_research.md) |
+| 3 | [区块重采样与回撤风险](research/sharkquant_phase3_research.md) |
+| 4.1 | [突破择时与随机入场](research/sharkquant_phase4_alpha.md) |
+| 4.2 | [退出机制消融与跨周期复核](research/sharkquant_phase4_2.md) |
+| 4.3 | [V11–V17、成交量与分批退出](research/sharkquant_phase4_3.md) |
+| 4.4 | [V18–V23、参数稳定性和过拟合](research/sharkquant_phase4_4.md) |
+| 4.5 | [V0、V17、V18、V22 与买入持有、定投](research/sharkquant_phase4_5.md) |
+
+## 阅读说明
+
+各报告保留研究当时的假设。第 3 阶段的 10% 回撤阈值仅用于历史压力测试，第 4 阶段起不按该阈值淘汰策略。最新比较关注同一笔本金能否同时获得更高净收益和更小回撤。
+
+本目录只收录 Markdown 研究报告。内部任务标识已隐去。文中提及的复算包、生产测试记录和原始行情未随报告发布。历史模拟包含重复使用的样本，不能视为未来收益保证。
