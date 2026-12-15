@@ -18,6 +18,7 @@ using sharkquant MCP:https://trade.sharkv2.com/mcp
 | 5.1 | [均值回归、交易成本与 V22 组合对照](research/sharkquant_phase5_1.md) |
 | 5.1B–D | [预注册方案与代码](research/sharkquant_phase5_1b_protocol.md) · [48 项过滤器检验结果](research/sharkquant_phase5_1b_results.md) |
 | BTC 专项 | [V0、V22 对比持有与定投 · 滚动窗口及成本压力](research/sharkquant_btc_baseline_review.md) |
+| 5.2 | [BTC 宏观投票、信号延迟与 V22 组合](research/sharkquant_phase5_2.md) |
 
 ## 阅读说明
 
