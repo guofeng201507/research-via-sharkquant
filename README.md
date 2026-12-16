@@ -23,6 +23,7 @@ using sharkquant MCP:https://trade.sharkv2.com/mcp
 | 5.4 | [BTC 原生逐笔对账、周票时间差与执行压力](research/sharkquant_phase5_4.md) |
 | 5.5 | [周调度与因子取数时间复核](research/sharkquant_phase5_5.md) |
 | 5.7 | [BTC 组合、等敞口对照与滚动检验](research/sharkquant_phase5_7.md) · [V22、F、G 定义](research/sharkquant_phase5_7.md#reference) |
+| 5.8 | [BTC 突破前波动率、V22 与 F 的增量检验](research/sharkquant_phase5_8.md) |
 
 ## 阅读说明
 
