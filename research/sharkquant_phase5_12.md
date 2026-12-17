@@ -1,5 +1,7 @@
 # Phase 5.12 | BTC 的突破、宏观过滤和负费率信号能否跨币种复用？
 
+> 2026-12-17 更新：本页保留历史结果和复算代码。最新主表请使用 [Binance 复算及 Phase 5.13](sharkquant_phase5_13.md)，宏观过滤的敏感性见 [Phase 5.14A](sharkquant_phase5_14.md)。旧版行情来源未锁定，勿用于排名。
+
 2026-12-16 · SharkQuant MCP 0.7.9 · 初版 9b16480，补测 da47d2a · [冻结规则](sharkquant_phase5_11.md) · [独立 FR3](sharkquant_phase5_10.md)
 
 ## 回填复验 · 2026-12-16 约 14:33–14:38 UTC
