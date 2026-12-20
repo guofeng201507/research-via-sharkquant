@@ -86,3 +86,7 @@ QP 报告 FAIL。平均训练 Sharpe 1.5215，平均测试 Sharpe −0.1777，�
 - SQ 提交需要幂等键。QP 首版移植的 Python abs(Decimal) 通过静态校验但无成交。依据 Decimal 文档改为 .abs() 后两策略均正常成交。QP 优化器需要 StrategyParams 每键一行，单行字典可通过校验却不能启动优化。建议区分无信号、运行时错误与任务成功，并展示逐柱错误计数。
 - QP 用一次优化和一次滚动检验请求启动 10 + 40 次计划回测。SQ 的独立参数组可逐项追溯。建议暴露回撤采样、成交时钟、仓位舍入和折内订单，便于核对。
 - QP 参考 [优化与验证](https://help.quantpilot.com/en/articles/18630707-optimize-a-strategy-and-check-its-robustness-from-your-ai-client) 和 [MCP 能力](https://help.quantpilot.com/en/articles/18329412-what-the-quantpilot-mcp-server-does)。仅验证历史回测，没有部署、模拟交易或实盘操作。
+
+## 后续实测
+
+[Phase 2 · 撮合、ETF 数据、纯通道与重调参对照](./quantpilot_sharkquant_phase2_20261220.md) 补充了原定 B1–B4。原文 55/20 冠军来自带 ATR 的 V1，第二轮无 ATR、不同搜索网格的冠军是 40/15。对同一组 V1 滚动测试期，SQ 固定 55/20 分折复合 +8.6647%，重调参 +3.6678%。两组均按折重置，未使用新的封存样本。
